@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Countdown Timer</h1>
+    
+    <div id="input-section" class="section">
+      <div class="input-group">
+        <input type="number" id="minutes-input" placeholder="Minutes" min="1" max="999" autofocus>
+        <button id="start-btn" class="btn btn-start">Start</button>
+      </div>
+    </div>
+    
+    <div id="timer-section" class="section" style="display: none;">
+      <div id="countdown-display">00:00</div>
+      <div class="button-group">
+        <button id="stop-btn" class="btn btn-stop">Stop</button>
+        <button id="reset-btn" class="btn btn-reset">Reset</button>
+      </div>
+    </div>
+    
+    <div id="status" class="status"></div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
